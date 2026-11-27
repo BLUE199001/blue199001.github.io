@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ site.title }}</title>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
     <style>
         :root {
             --primary-color: #003366;
@@ -32,38 +33,41 @@
         }
 
         .inner-header {
-            max-width: 1100px;
+            max-width: 1400px;
             margin: 0 auto;
             width: 100%;
             padding: 0 20px;
         }
 
-        .inner-header h1 { font-size: 1.5rem; margin: 0; }
+        .inner-header h1 {
+            font-size: 1.5rem;
+            margin: 0;
+        }
 
         /* 外层容器 */
         .container {
-            max-width: 1100px;
+            max-width: 1400px;
             margin: 0 auto;
             padding: 0 20px 40px;
         }
 
         /* =============================
-           核心：左右两栏并排布局
-           左栏：照片 + 个人信息（固定宽度）
-           右栏：Markdown 正文（自适应）
+           左右两栏并排布局
+           左栏：照片 + 个人信息
+           右栏：Markdown 正文
            ============================= */
         .page-layout {
             display: flex;
             flex-direction: row;
             align-items: flex-start;
-            gap: 50px;
+            gap: 30px;
         }
 
         /* 左栏：固定宽度 */
         .left-panel {
             flex: 0 0 220px;
             width: 220px;
-            position: sticky;   /* 可选：滚动时左栏固定 */
+            position: sticky;
             top: 20px;
         }
 
@@ -116,6 +120,16 @@
             margin-bottom: 6px;
         }
 
+        /* 防止 CCF A 等加粗标记内部换行 */
+        .main-content li strong {
+            white-space: nowrap;
+        }
+
+        /* 会议名称及等级保持在一起 */
+        .publication-venue {
+            white-space: nowrap;
+        }
+
         /* 响应式：手机端变为上下结构 */
         @media (max-width: 768px) {
             .page-layout {
@@ -136,6 +150,7 @@
         }
     </style>
 </head>
+
 <body>
 
 <header>
@@ -149,12 +164,22 @@
 
         <!-- 左栏：照片 + 个人信息 -->
         <aside class="left-panel">
-            <img src="{{ '/assets/avatar.png' | relative_url }}" alt="Jianfeng Qu" class="profile-pic">
+            <img src="{{ '/assets/avatar.png' | relative_url }}"
+                 alt="Jianfeng Qu"
+                 class="profile-pic">
+
             <div class="profile-info">
                 <h2>瞿剑峰 (Jianfeng Qu)</h2>
+
                 <p><strong>副教授 / 硕士生导师</strong></p>
+
                 <p>中国人民大学 智慧治理学院</p>
-                <p>Email: <a href="mailto:jfqu@ruc.edu.cn">jfqu@ruc.edu.cn</a></p>
+
+                <p>Email:
+                    <a href="mailto:jfqu@ruc.edu.cn">
+                        jfqu@ruc.edu.cn
+                    </a>
+                </p>
             </div>
         </aside>
 
