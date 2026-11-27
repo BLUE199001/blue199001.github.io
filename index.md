@@ -14,6 +14,9 @@
 * Data mining
 
 ### 2. Publications(selected)
+* WorldCausalGen-Bench: Benchmarking Real World Causal Reasoning in Image Generation Models. (KDD 2027) (**CCF A**)
+* Reading Attribution from Attention: Evidence Heads as Latent Attribution Mechanisms in LLMs. (NeurIPS 2026) (**CCF A**)
+* CausalConflictBench: Can Multimodal Models Follow Local Mechanisms That Conflict with Commonsense? (NeurIPS 2026) (**CCF A**)
 * Expert Heads: Robust Evidence Identification for Large Language Models.(ICLR 2026)(**CCF A**)
 * Towards Practical LLM Unlearning: Efficient, Modular, and Retain-Frees.(WWW 2026)(**CCF A**)
 * Balancing Positive and Negative Classification Error Rates in Positive-Unlabeled Learning.(NeurIPS 2025)(**CCF A**)
